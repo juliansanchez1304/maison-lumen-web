@@ -1,7 +1,7 @@
 import os
 P='public'
 FORM='https://formspree.io/f/FORMSPREE_ID'
-EMAIL='CORREO_DE_CONTACTO'
+EMAIL='maisonlumenofficial@gmail.com'
 M={
 'dani':dict(n='Dani',age=29,tag='Deportivo · Lifestyle · Automoción',
  short='Cercano, atlético y seguro de sí mismo.',
@@ -93,7 +93,7 @@ page('transparencia-ia.html','Transparencia sobre IA · Maison Lumen','Todas las
 <p>Todas las imágenes y vídeos que publicamos o entregamos a clientes se identifican como contenido generado o manipulado artificialmente, de acuerdo con el artículo 50 del Reglamento (UE) 2024/1689 sobre inteligencia artificial.</p>
 <p>Si utilizas nuestro contenido en tu tienda o en tus redes, te pedimos que mantengas esa indicación visible.</p></section>''')
 # legales
-OWN='<p><strong>Titular:</strong> Francisco Julián Sánchez León<br><strong>NIF:</strong> NIF_PENDIENTE<br><strong>Domicilio:</strong> DOMICILIO_PENDIENTE (Huévar del Aljarafe, Sevilla)<br><strong>Correo:</strong> '+EMAIL+'</p>'
+OWN='<p><strong>Titular:</strong> Francisco Julián Sánchez León<br><strong>NIF:</strong> 28488555L<br><strong>Domicilio:</strong> Calle Almazara, 2, 41830 Huévar del Aljarafe (Sevilla)<br><strong>Correo:</strong> '+EMAIL+'</p>'
 page('aviso-legal.html','Aviso legal · Maison Lumen','Aviso legal de Maison Lumen.',
 f'''<section class="sec narrow legal"><h1>Aviso legal</h1><p>En cumplimiento de la Ley 34/2002 de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), se informa de los datos del titular de este sitio web.</p>{OWN}
 <h3>Propiedad intelectual</h3><p>Los textos, imágenes y personajes virtuales de este sitio son propiedad del titular. Queda prohibida su reproducción o uso comercial sin autorización expresa.</p>
