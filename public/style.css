@@ -11,7 +11,7 @@ nav a{margin-left:26px;text-decoration:none;font-size:.9rem;letter-spacing:.08em
 .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;color:var(--gold);margin:0}
 .lead{font-size:1.2rem;color:var(--mut)}
 .hero-i,.gal figure,.card{position:relative}
-.hero-i img{width:100%;border-radius:3px;display:block;max-height:78vh;object-fit:cover}
+.hero-i img{width:100%;border-radius:3px;display:block;max-height:78vh;object-fit:cover;object-position:center top}
 .btn{display:inline-block;background:var(--ink);color:#fff;padding:14px 28px;text-decoration:none;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);cursor:pointer;margin:6px 8px 6px 0}
 .btn:hover{background:var(--gold);border-color:var(--gold)}.btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{color:#fff}
 .sec{padding:6vw 5vw}.sec.alt{background:var(--alt)}.sec.cta{text-align:center;background:var(--ink);color:#fff}.sec.cta .btn{background:#fff;color:var(--ink)}
