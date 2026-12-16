@@ -26,7 +26,7 @@ def page(fn,title,desc,body,og='img/og.jpg',depth=0,cls=''):
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}">
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:image" content="{og}">
-<meta name="robots" content="index,follow"><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css"></head>
+<meta name="robots" content="index,follow"><meta name="google-site-verification" content="k5zcCrfzplZQhk1rgxSubU53p3hj3R9Tj0brAPf6EVA"><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="stylesheet" href="style.css"></head>
 <body class="{cls}"><header class="top"><a class="logo" href="index.html">Maison <em>Lumen</em></a><nav>{nv}</nav></header>
 <main>{body}</main>
 <footer><div class="fwrap"><div><strong class="logo">Maison <em>Lumen</em></strong><p>Agencia de modelos virtuales creados con inteligencia artificial.</p></div>
