@@ -116,4 +116,7 @@ f'''<section class="sec narrow legal"><h1>Política de privacidad</h1><h3>Respon
 <h3>Derechos</h3><p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a '''+EMAIL+'''. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p></section>''')
 page('cookies.html','Política de cookies · Maison Lumen','Política de cookies de Maison Lumen.',
 '''<section class="sec narrow legal"><h1>Política de cookies</h1><p>Este sitio no utiliza cookies propias ni de terceros con fines publicitarios, de seguimiento o analíticos. Solo se emplean los recursos técnicos imprescindibles para su funcionamiento.</p><p>Si en el futuro se añadiera una herramienta de analítica, actualizaremos esta política y pediremos tu consentimiento antes de activarla.</p></section>''')
-open(P+'/robots.txt','w').write('User-agent: *\nAllow: /\n')
+BASE='https://maison-lumen-web.lumenmodels.workers.dev'
+open(P+'/robots.txt','w').write('User-agent: *\nAllow: /\n\nSitemap: '+BASE+'/sitemap.xml\n')
+_pg=['','modelos','dani','lucia','marta','servicios','contacto','transparencia-ia','aviso-legal','privacidad','cookies']
+open(P+'/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{BASE}/{x}</loc></url>\n' for x in _pg)+'</urlset>\n')
