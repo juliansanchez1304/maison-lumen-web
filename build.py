@@ -1,6 +1,6 @@
 import os
 P='public'
-FORM='https://formspree.io/f/FORMSPREE_ID'
+FORM='https://formspree.io/f/xdezdero'
 EMAIL='maisonlumenofficial@gmail.com'
 M={
 'dani':dict(n='Dani',age=29,tag='Deportivo · Lifestyle · Automoción',
